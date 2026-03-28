@@ -2,9 +2,11 @@
 Hi, I'm Obed   
 Computer Science student at Griffith College, Ireland.  
 I build ESP32-based embedded systems and document my learning journey publicly.
-🎥 Watch My Embedded Systems Introduction Video  
+
+ Watch My Embedded Systems Introduction Video  
 [YouTube Link]
 
+Skills Learnt So far :
 - Embedded C & ESP32 Development
 - ADC Signal Processing
 - Hardware–Software Integration
